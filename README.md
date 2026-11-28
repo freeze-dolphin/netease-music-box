@@ -6,10 +6,10 @@
 #### <a href="https://gist.github.com/8341b370556ca6eb6b1451616894114a" target="_blank">🎵 我最近一周的听歌排行</a>
 ```text
 🥇 Enigma (Re-Verse Mix) - onoken/Atomic Tomoya
-🥈 Acnoss (long) - onoken
-🥉 絵空の月 (feat. Sennzai) [vocal ver.] - onoken/Sennzai
-🏅 Time Jacker (long) - onoken
-🏅 Ververg III (feat. b) [long] - onoken/b
+🥈 Sylaphz (long) - onoken
+🥉 ΛZΛLEΛ (long) - onoken/ak+q
+🏅 Melodiniq (long) - onoken/owl＊tree
+🏅 Acnoss (long) - onoken
 ```
 
 <!-- netease-music-box end -->

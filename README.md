@@ -5,11 +5,11 @@
 <!-- netease-music-box start -->
 #### <a href="https://gist.github.com/8341b370556ca6eb6b1451616894114a" target="_blank">🎵 我最近一周的听歌排行</a>
 ```text
-🥇 Enigma (Re-Verse Mix) - onoken/Atomic Tomoya
-🥈 Melodiniq (long) - onoken/owl＊tree
-🥉 Acnoss (long) - onoken
+🥇 Melodiniq (long) - onoken/owl＊tree
+🥈 Enigma (Re-Verse Mix) - onoken/Atomic Tomoya
+🥉 ΛZΛLEΛ (long) - onoken/ak+q
+🏅 Acnoss (long) - onoken
 🏅 Ververg III (feat. b) [long] - onoken/b
-🏅 Sylaphz (long) - onoken
 ```
 
 <!-- netease-music-box end -->

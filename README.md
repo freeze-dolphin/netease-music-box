@@ -9,7 +9,7 @@
 🥈 Enigma (Re-Verse Mix) - onoken/Atomic Tomoya
 🥉 ΛZΛLEΛ (long) - onoken/ak+q
 🏅 Acnoss (long) - onoken
-🏅 Ververg III (feat. b) [long] - onoken/b
+🏅 絵空の月 (feat. Sennzai) [vocal ver.] - onoken/Sennzai
 ```
 
 <!-- netease-music-box end -->

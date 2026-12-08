@@ -5,11 +5,11 @@
 <!-- netease-music-box start -->
 #### <a href="https://gist.github.com/8341b370556ca6eb6b1451616894114a" target="_blank">🎵 我最近一周的听歌排行</a>
 ```text
-🥇 Melodiniq (long) - onoken/owl＊tree
-🥈 Enigma (Re-Verse Mix) - onoken/Atomic Tomoya
-🥉 ΛZΛLEΛ (long) - onoken/ak+q
-🏅 Acnoss (long) - onoken
-🏅 絵空の月 (feat. Sennzai) [vocal ver.] - onoken/Sennzai
+🥇 Overmiss (Stutter House) - BLACK EGG/Wehti/YaKio/Hiyami
+🥈 Melodiniq (long) - onoken/owl＊tree
+🥉 rewind #N - Empty old City
+🏅 Goose - Polyphia
+🏅 Enigma (Re-Verse Mix) - onoken/Atomic Tomoya
 ```
 
 <!-- netease-music-box end -->

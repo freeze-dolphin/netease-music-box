@@ -5,11 +5,11 @@
 <!-- netease-music-box start -->
 #### <a href="https://gist.github.com/8341b370556ca6eb6b1451616894114a" target="_blank">🎵 我最近一周的听歌排行</a>
 ```text
-🥇 Overmiss (Stutter House) - BLACK EGG/Wehti/YaKio/Hiyami
-🥈 Melodiniq (long) - onoken/owl＊tree
-🥉 rewind #N - Empty old City
+🥇 COLOR CHART (feat. Emi Evans) - onoken/Emi Evans
+🥈 rewind #N - Empty old City
+🥉 Overmiss (Stutter House) - BLACK EGG/Wehti/YaKio/Hiyami
+🏅 Night Drawmers - onoken
 🏅 Goose - Polyphia
-🏅 Enigma (Re-Verse Mix) - onoken/Atomic Tomoya
 ```
 
 <!-- netease-music-box end -->

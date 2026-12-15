@@ -5,11 +5,11 @@
 <!-- netease-music-box start -->
 #### <a href="https://gist.github.com/8341b370556ca6eb6b1451616894114a" target="_blank">🎵 我最近一周的听歌排行</a>
 ```text
-🥇 COLOR CHART (feat. Emi Evans) - onoken/Emi Evans
-🥈 rewind #N - Empty old City
-🥉 Lose My Mind (feat. Doja Cat) [From F1® The Movie] - Don Toliver/Doja Cat
-🏅 Overmiss (Stutter House) - BLACK EGG/Wehti/YaKio/Hiyami
-🏅 「拉海洛」之心 - 鸣潮先约电台/baitian/Victor Borba/Casey Lee Williams
+🥇 Lose My Mind (feat. Doja Cat) [From F1® The Movie] - Don Toliver/Doja Cat
+🥈 COLOR CHART (feat. Emi Evans) - onoken/Emi Evans
+🥉 Sylaphz (long) - onoken
+🏅 ΛZΛLEΛ (long) - onoken/ak+q
+🏅 King of Diamonds (feat. SAROS) - AIKA/SAROS
 ```
 
 <!-- netease-music-box end -->

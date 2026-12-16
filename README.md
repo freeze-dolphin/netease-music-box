@@ -9,7 +9,7 @@
 🥈 COLOR CHART (feat. Emi Evans) - onoken/Emi Evans
 🥉 Sylaphz (long) - onoken
 🏅 ΛZΛLEΛ (long) - onoken/ak+q
-🏅 King of Diamonds (feat. SAROS) - AIKA/SAROS
+🏅 Petrichor - void (Mournfinale)
 ```
 
 <!-- netease-music-box end -->

@@ -5,11 +5,11 @@
 <!-- netease-music-box start -->
 #### <a href="https://gist.github.com/8341b370556ca6eb6b1451616894114a" target="_blank">🎵 我最近一周的听歌排行</a>
 ```text
-🥇 Lose My Mind (feat. Doja Cat) [From F1® The Movie] - Don Toliver/Doja Cat
-🥈 COLOR CHART (feat. Emi Evans) - onoken/Emi Evans
-🥉 Sylaphz (long) - onoken
-🏅 ΛZΛLEΛ (long) - onoken/ak+q
-🏅 Petrichor - void (Mournfinale)
+🥇 Petrichor - void (Mournfinale)
+🥈 Lose My Mind (feat. Doja Cat) [From F1® The Movie] - Don Toliver/Doja Cat
+🥉 Desultory Signals - technoplanet
+🏅 COLOR CHART (feat. Emi Evans) - onoken/Emi Evans
+🏅 Sylaphz (long) - onoken
 ```
 
 <!-- netease-music-box end -->

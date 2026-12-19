@@ -8,8 +8,8 @@
 🥇 Petrichor - void (Mournfinale)
 🥈 Lose My Mind (feat. Doja Cat) [From F1® The Movie] - Don Toliver/Doja Cat
 🥉 Desultory Signals - technoplanet
-🏅 COLOR CHART (feat. Emi Evans) - onoken/Emi Evans
-🏅 Sylaphz (long) - onoken
+🏅 ハテ - rN/Frums
+🏅 Exoplanetary Mirage - かめりあ
 ```
 
 <!-- netease-music-box end -->

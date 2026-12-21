@@ -6,10 +6,10 @@
 #### <a href="https://gist.github.com/8341b370556ca6eb6b1451616894114a" target="_blank">🎵 我最近一周的听歌排行</a>
 ```text
 🥇 Petrichor - void (Mournfinale)
-🥈 Lose My Mind (feat. Doja Cat) [From F1® The Movie] - Don Toliver/Doja Cat
-🥉 Desultory Signals - technoplanet
-🏅 ハテ - rN/Frums
-🏅 Exoplanetary Mirage - かめりあ
+🥈 Desultory Signals - technoplanet
+🥉 Lose My Mind (feat. Doja Cat) [From F1® The Movie] - Don Toliver/Doja Cat
+🏅 Aether Crest: Celestial - 水野健治/void (Mournfinale)
+🏅 Remind a Locus - void (Mournfinale)
 ```
 
 <!-- netease-music-box end -->

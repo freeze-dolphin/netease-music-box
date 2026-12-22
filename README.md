@@ -7,9 +7,9 @@
 ```text
 🥇 Petrichor - void (Mournfinale)
 🥈 Desultory Signals - technoplanet
-🥉 Lose My Mind (feat. Doja Cat) [From F1® The Movie] - Don Toliver/Doja Cat
-🏅 Aether Crest: Celestial - 水野健治/void (Mournfinale)
+🥉 Aether Crest: Celestial - 水野健治/void (Mournfinale)
 🏅 Remind a Locus - void (Mournfinale)
+🏅 Grinding Of The Teeth X General Release - KTSKR
 ```
 
 <!-- netease-music-box end -->

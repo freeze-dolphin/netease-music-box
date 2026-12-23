@@ -5,10 +5,10 @@
 <!-- netease-music-box start -->
 #### <a href="https://gist.github.com/8341b370556ca6eb6b1451616894114a" target="_blank">🎵 我最近一周的听歌排行</a>
 ```text
-🥇 Petrichor - void (Mournfinale)
-🥈 Desultory Signals - technoplanet
+🥇 风会记得我们的歌 - CMJ
+🥈 Petrichor - void (Mournfinale)
 🥉 Aether Crest: Celestial - 水野健治/void (Mournfinale)
-🏅 Remind a Locus - void (Mournfinale)
+🏅 Desultory Signals - technoplanet
 🏅 Grinding Of The Teeth X General Release - KTSKR
 ```
 

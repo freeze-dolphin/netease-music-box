@@ -8,8 +8,8 @@
 🥇 风会记得我们的歌 - CMJ
 🥈 Petrichor - void (Mournfinale)
 🥉 Aether Crest: Celestial - 水野健治/void (Mournfinale)
-🏅 Desultory Signals - technoplanet
 🏅 Grinding Of The Teeth X General Release - KTSKR
+🏅 Desultory Signals - technoplanet
 ```
 
 <!-- netease-music-box end -->

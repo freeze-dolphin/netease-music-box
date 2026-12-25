@@ -5,11 +5,11 @@
 <!-- netease-music-box start -->
 #### <a href="https://gist.github.com/8341b370556ca6eb6b1451616894114a" target="_blank">🎵 我最近一周的听歌排行</a>
 ```text
-🥇 风会记得我们的歌 - CMJ
+🥇 Aether Crest: Celestial - 水野健治/void (Mournfinale)
 🥈 Petrichor - void (Mournfinale)
-🥉 Aether Crest: Celestial - 水野健治/void (Mournfinale)
-🏅 Grinding Of The Teeth X General Release - KTSKR
-🏅 Desultory Signals - technoplanet
+🥉 Grinding Of The Teeth X General Release - KTSKR
+🏅 Harbinger - void (Mournfinale)
+🏅 Dedication - void (Mournfinale)
 ```
 
 <!-- netease-music-box end -->

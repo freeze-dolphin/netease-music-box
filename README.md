@@ -6,8 +6,8 @@
 #### <a href="https://gist.github.com/8341b370556ca6eb6b1451616894114a" target="_blank">🎵 我最近一周的听歌排行</a>
 ```text
 🥇 Aether Crest: Celestial - 水野健治/void (Mournfinale)
-🥈 Petrichor - void (Mournfinale)
-🥉 Grinding Of The Teeth X General Release - KTSKR
+🥈 Grinding Of The Teeth X General Release - KTSKR
+🥉 Petrichor - void (Mournfinale)
 🏅 Harbinger - void (Mournfinale)
 🏅 Dedication - void (Mournfinale)
 ```
